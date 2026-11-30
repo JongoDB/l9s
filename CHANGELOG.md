@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.15.1
+- Dependencies: filelock 4.3.1 → 4.3.2
+- Dependencies: httpcore2 2.16.2 → 2.17.0
+- Dependencies: httpx2 2.16.2 → 2.17.0
+- Dependencies: huggingface-hub 2.4.0 → 2.5.0
+- Dependencies: mlx 0.32.4 → 0.32.5
+- Dependencies: mlx-metal 0.32.4 → 0.32.5
+- Dependencies: packaging 26.3 → 26.4
+- Dependencies: platformdirs 4.14.8 → 4.14.9
+- Dependencies: regex 2026.11.19 → 2026.11.30
+- Dependencies: transformers 5.24.0 → 5.24.1
+- Dependencies: typer 0.29.2 → 0.29.3
+
 ## 0.15.0
 - **l9s turbo** (experimental): `l9s turbo on` serves models with [Magnitude](https://magnitude.dev), which spreads mixture-of-experts models over GPU memory, RAM and the SSD so models larger than memory run. The proxy maps l9s's routes to Magnitude's (`/v1/…` → `/inference/v1/…`, `/v1/messages` → `/inference/anthropic/v1/messages`) and passes the Anthropic and Responses APIs through untranslated. Turbo profiles name Magnitude model IDs (`l9s serve qwen3.8-flash-next:gguf:nvfp4 --name flash`); `l9s pull <magnitude-id>` downloads with Magnitude; `l9s turbo off` goes back to mlx-lm / vLLM. Mode switches keep turbo on. The TUI's Settings › l9s turbo does the same: turbo's status, turning it on and off, and Magnitude's recommended models to serve.
 - With turbo on, `l9s info`, `l9s quickstart` and `l9s optimize` analyze a Hugging Face repo for this machine's own model server (mlx-lm on a Mac) instead of vLLM.
