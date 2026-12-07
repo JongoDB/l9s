@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.15.2
+- Dependencies: filelock 4.3.2 → 4.3.3
+- Dependencies: httpcore2 2.17.0 → 2.18.1
+- Dependencies: httpx2 2.17.0 → 2.18.1
+- Dependencies: huggingface-hub 2.5.0 → 2.6.0
+- Dependencies: idna 3.20 → 3.21
+- Dependencies: kernels new → 0.19.1
+- Dependencies: regex 2026.11.30 → 2026.12.6
+- Dependencies: tomlkit new → 0.15.3
+- Dependencies: transformers 5.24.1 → 5.27.0
+
 ## 0.15.1
 - Dependencies: filelock 4.3.1 → 4.3.2
 - Dependencies: httpcore2 2.16.2 → 2.17.0

@@ -20,7 +20,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     # via
     #   tqdm
     #   typer
-filelock==4.3.2
+filelock==4.3.3
     # via huggingface-hub
 frozenlist==1.8.0
     # via
@@ -32,24 +32,27 @@ h11==0.16.0 ; sys_platform != 'emscripten'
     # via httpcore2
 hf-xet==1.8.0
     # via huggingface-hub
-httpcore2==2.17.0 ; sys_platform != 'emscripten'
+httpcore2==2.18.1 ; sys_platform != 'emscripten'
     # via httpx2
-httpx2==2.17.0
+httpx2==2.18.1
     # via huggingface-hub
 httpx2-jsfetch==1.0 ; sys_platform == 'emscripten'
     # via httpx2
-huggingface-hub==2.5.0
+huggingface-hub==2.6.0
     # via
     #   -r requirements.in
+    #   kernels
     #   tokenizers
     #   transformers
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   httpx2
     #   yarl
 jinja2==3.1.6 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via mlx-lm
+kernels==0.19.1 ; platform_machine == 'arm64' and sys_platform == 'darwin'
+    # via transformers
 linkify-it-py==2.2.0
     # via markdown-it-py
 markdown-it-py==4.3.0
@@ -80,6 +83,7 @@ numpy==2.5.5 ; platform_machine == 'arm64' and sys_platform == 'darwin'
 packaging==26.4
     # via
     #   huggingface-hub
+    #   kernels
     #   transformers
 platformdirs==4.14.9
     # via textual
@@ -100,9 +104,10 @@ pygments==2.21.0
 pyyaml==6.0.4
     # via
     #   huggingface-hub
+    #   kernels
     #   mlx-lm
     #   transformers
-regex==2026.11.30 ; platform_machine == 'arm64' and sys_platform == 'darwin'
+regex==2026.12.6 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via transformers
 rich==15.0.0
     # via
@@ -118,11 +123,13 @@ textual==8.2.8
     # via -r requirements.in
 tokenizers==0.23.3 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via transformers
+tomlkit==0.15.3 ; platform_machine == 'arm64' and sys_platform == 'darwin'
+    # via kernels
 tqdm==4.70.1
     # via
     #   huggingface-hub
     #   transformers
-transformers==5.24.1 ; platform_machine == 'arm64' and sys_platform == 'darwin'
+transformers==5.27.0 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via mlx-lm
 truststore==0.10.5 ; sys_platform != 'emscripten'
     # via
