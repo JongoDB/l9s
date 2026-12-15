@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.15.3
+- Dependencies: filelock 4.3.3 → 4.6.1
+- Dependencies: hf-xet 1.8.0 → 1.8.2
+- Dependencies: huggingface-hub 2.6.0 → 2.7.0
+- Dependencies: idna 3.21 → 3.22
+- Dependencies: linkify-it-py 2.2.0 → 2.2.1
+- Dependencies: platformdirs 4.14.9 → 4.15.1
+- Dependencies: protobuf 7.36.2 → 7.37.0
+- Dependencies: pyyaml 6.0.4 → 6.0.5
+- Dependencies: regex 2026.12.6 → 2026.12.10
+- Dependencies: transformers 5.27.0 → 5.27.1
+
 ## 0.15.2
 - Dependencies: filelock 4.3.2 → 4.3.3
 - Dependencies: httpcore2 2.17.0 → 2.18.1
