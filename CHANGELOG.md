@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.15.4
+- Dependencies: filelock 4.6.1 → 4.7.0
+- Dependencies: huggingface-hub 2.7.0 → 2.8.0
+- Dependencies: kernels 0.19.1 → 0.19.3
+- Dependencies: linkify-it-py 2.2.1 → 2.2.3
+- Dependencies: markdown-it-py 4.3.0 → 4.4.0
+- Dependencies: mdit-py-plugins 0.7.0 → 0.8.0
+- Dependencies: mlx 0.32.5 → 0.33.0
+- Dependencies: mlx-metal 0.32.5 → 0.33.0
+- Dependencies: multidict 7.2.1 → 7.3.0
+- Dependencies: platformdirs 4.15.1 → 4.16.0
+- Dependencies: protobuf 7.37.0 → 7.37.1
+- Dependencies: regex 2026.12.10 → 2026.12.19
+- Dependencies: tqdm 4.70.1 → 4.70.2
+- Dependencies: typer 0.29.3 → 0.29.5
+
 ## 0.15.3
 - Dependencies: filelock 4.3.3 → 4.6.1
 - Dependencies: hf-xet 1.8.0 → 1.8.2
